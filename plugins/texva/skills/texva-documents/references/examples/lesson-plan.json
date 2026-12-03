@@ -1,0 +1,43 @@
+[
+  {"type": "paragraph", "text": "**KẾ HOẠCH BÀI DẠY**"},
+  {"type": "heading", "level": 1, "text": "HÀM SỐ $y = ax^2 \\ (a \\neq 0)$"},
+  {"type": "paragraph", "text": "**Môn học:** Toán – Lớp 9\n**Thời gian thực hiện:** 1 tiết (45 phút)\n**Người soạn:** [CẦN BỔ SUNG: họ tên giáo viên]"},
+  {"type": "heading", "level": 2, "text": "I. MỤC TIÊU"},
+  {"type": "paragraph", "text": "**1. Về kiến thức:**"},
+  {"type": "list", "ordered": false, "items": [
+    "Nhận biết được hàm số dạng $y = ax^2 \\ (a \\neq 0)$ qua các ví dụ thực tế.",
+    "Tính được giá trị của hàm số $y = ax^2$ tại một giá trị cho trước của $x$ và ngược lại."
+  ]},
+  {"type": "paragraph", "text": "**2. Về năng lực:**"},
+  {"type": "list", "ordered": false, "items": [
+    "Năng lực chung: giao tiếp và hợp tác khi làm việc nhóm; tự chủ và tự học khi hoàn thành bảng giá trị.",
+    "Năng lực đặc thù: mô hình hóa toán học (lập công thức $S = \\pi R^2$, $s = 5t^2$); giải quyết vấn đề toán học (tính giá trị, tìm $x$ khi biết $y$)."
+  ]},
+  {"type": "paragraph", "text": "**3. Về phẩm chất:** Chăm chỉ hoàn thành nhiệm vụ; trung thực khi báo cáo kết quả nhóm."},
+  {"type": "heading", "level": 2, "text": "II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU"},
+  {"type": "list", "ordered": false, "items": ["**Giáo viên:** máy chiếu, phiếu học tập số 1 (bảng giá trị).", "**Học sinh:** máy tính cầm tay, bảng nhóm."]},
+  {"type": "heading", "level": 2, "text": "III. TIẾN TRÌNH DẠY HỌC"},
+  {"type": "heading", "level": 3, "text": "Hoạt động 1: Mở đầu (5 phút)"},
+  {"type": "paragraph", "text": "**a) Mục tiêu:** Tạo nhu cầu tìm hiểu một dạng hàm số mới.\n**b) Nội dung:** Diện tích hình tròn bán kính $R$ là bao nhiêu? Khi $R$ tăng gấp đôi thì diện tích thay đổi thế nào?\n**c) Sản phẩm:** $S = \\pi R^2$; khi $R$ tăng gấp đôi thì $S$ tăng gấp bốn.\n**d) Tổ chức thực hiện:**"},
+  {"type": "table", "header": ["Hoạt động của GV và HS", "Sản phẩm dự kiến"], "rows": [
+    ["**Bước 1. Chuyển giao nhiệm vụ:** GV chiếu câu hỏi về diện tích hình tròn.", "Câu hỏi trên màn chiếu."],
+    ["**Bước 2. Thực hiện nhiệm vụ:** HS làm cá nhân, tính $S$ với $R = 1$ và $R = 2$.", "$S = \\pi$ và $S = 4\\pi$."],
+    ["**Bước 3. Báo cáo, thảo luận:** 1–2 HS trình bày.", "$S$ tăng gấp bốn."],
+    ["**Bước 4. Kết luận, nhận định:** GV giới thiệu: $S = \\pi R^2$ là một hàm số dạng $y = ax^2$.", "Tên bài học."]
+  ]},
+  {"type": "heading", "level": 3, "text": "Hoạt động 2: Hình thành kiến thức mới (20 phút)"},
+  {"type": "paragraph", "text": "**a) Mục tiêu:** Nhận biết được hàm số $y = ax^2$, tính được giá trị của hàm số.\n**b) Nội dung:** Phiếu học tập số 1: điền bảng giá trị của $y = 2x^2$ với $x = -2; -1; 0; 1; 2$.\n**c) Sản phẩm:** Bảng giá trị $y = 8; 2; 0; 2; 8$ và định nghĩa hàm số $y = ax^2 \\ (a \\neq 0)$.\n**d) Tổ chức thực hiện:**"},
+  {"type": "table", "header": ["Hoạt động của GV và HS", "Sản phẩm dự kiến"], "rows": [
+    ["**Bước 1. Chuyển giao nhiệm vụ:** GV phát phiếu học tập số 1, chia nhóm 4 HS.", "Phiếu học tập số 1."],
+    ["**Bước 2. Thực hiện nhiệm vụ:** Các nhóm tính và điền bảng (10 phút).", "$y = 8; 2; 0; 2; 8$."],
+    ["**Bước 3. Báo cáo, thảo luận:** Đại diện 2 nhóm treo bảng nhóm, các nhóm khác nhận xét.", "Nhận xét: hai giá trị đối nhau của $x$ cho cùng một giá trị của $y$."],
+    ["**Bước 4. Kết luận, nhận định:** GV chốt định nghĩa.", "Hàm số $y = ax^2 \\ (a \\neq 0)$ xác định với mọi $x \\in \\mathbb{R}$."]
+  ]},
+  {"type": "callout", "kind": "definition", "title": "Định nghĩa", "text": "Hàm số có dạng $y = ax^2$ với $a$ là hằng số khác $0$ gọi là hàm số $y = ax^2 \\ (a \\neq 0)$."},
+  {"type": "heading", "level": 3, "text": "Hoạt động 3: Luyện tập (15 phút)"},
+  {"type": "paragraph", "text": "**a) Mục tiêu:** Tính được giá trị của hàm số tại giá trị cho trước của biến.\n**b) Nội dung:** Bài 1 dưới đây, HS làm cá nhân rồi đổi chéo kiểm tra.\n**c) Sản phẩm:** $f(-3) = 18$; $f(1{,}5) = 4{,}5$.\n**d) Tổ chức thực hiện:** GV giao bài (Bước 1); HS làm cá nhân 8 phút (Bước 2); 1 HS lên bảng, cả lớp nhận xét (Bước 3); GV chốt cách thay số (Bước 4)."},
+  {"type": "question", "kind": "calculation", "answer_lines": 0, "text": "Cho hàm số $y = f(x) = 2x^2$. Tính $f(-3)$ và $f(1{,}5)$."},
+  {"type": "heading", "level": 3, "text": "Hoạt động 4: Vận dụng (5 phút)"},
+  {"type": "paragraph", "text": "**a) Mục tiêu:** Vận dụng được hàm số $y = ax^2$ vào bài toán thực tế.\n**b) Nội dung:** Bài 2 dưới đây (lấy $g \\approx 10$ m/s², quãng đường rơi tự do $s = 5t^2$).\n**c) Sản phẩm:** Sau 3 giây vật rơi được $45$ m; vật rơi $80$ m sau $4$ giây.\n**d) Tổ chức thực hiện:** GV giao bài về nhà; HS nộp lời giải vào tiết sau; GV nhận xét đầu tiết sau."},
+  {"type": "question", "kind": "calculation", "answer_lines": 0, "text": "Một vật rơi tự do, quãng đường rơi được sau $t$ giây là $s = 5t^2$ (mét). Tính quãng đường vật rơi sau 3 giây. Sau bao lâu vật rơi được 80 m?"}
+]

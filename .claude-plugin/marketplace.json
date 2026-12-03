@@ -1,0 +1,17 @@
+{
+  "name": "texva",
+  "owner": {
+    "name": "Texva",
+    "url": "https://texva.app"
+  },
+  "metadata": {
+    "description": "Texva for Claude: the Texva connector (documents, figures, slides, designs, whiteboards) and its skills."
+  },
+  "plugins": [
+    {
+      "name": "texva",
+      "source": "./plugins/texva",
+      "description": "Write and edit Texva documents, figures, slides, designs and whiteboards from Claude: the Texva connector and its skills."
+    }
+  ]
+}

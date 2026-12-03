@@ -1,0 +1,37 @@
+[
+  {"type": "paragraph", "text": "**LỜI CAM ĐOAN**"},
+  {"type": "paragraph", "text": "Tôi xin cam đoan sáng kiến kinh nghiệm này là kết quả nghiên cứu và áp dụng của bản thân tại [CẦN BỔ SUNG: tên trường] trong năm học 2025 - 2026, không sao chép của người khác. Các số liệu nêu trong sáng kiến là trung thực."},
+  {"type": "page_break"},
+  {"type": "heading", "level": 1, "text": "Mở đầu"},
+  {"type": "heading", "level": 2, "text": "Lý do chọn đề tài"},
+  {"type": "paragraph", "text": "Chương trình giáo dục phổ thông 2018 yêu cầu chuyển từ truyền thụ kiến thức sang phát triển phẩm chất và năng lực người học [1]. Kế hoạch bài dạy theo Công văn 5512 tổ chức mỗi tiết học thành chuỗi hoạt động học tập [2]. Tuy vậy, trong các tiết học về hàm số bậc hai ở lớp 10, nhiều học sinh còn lúng túng khi đọc đồ thị và vận dụng vào bài toán thực tế. [CẦN BỔ SUNG: quan sát cụ thể của tác giả tại lớp dạy]."},
+  {"type": "heading", "level": 2, "text": "Mục đích, đối tượng và phạm vi nghiên cứu"},
+  {"type": "list", "ordered": false, "items": [
+    "**Mục đích:** đề xuất cách tổ chức hoạt động nhóm giúp học sinh lớp 10 vận dụng được hàm số bậc hai vào bài toán thực tế.",
+    "**Đối tượng:** hoạt động nhóm trong dạy học chủ đề hàm số bậc hai.",
+    "**Phạm vi:** học sinh các lớp [CẦN BỔ SUNG: lớp áp dụng], năm học 2025 - 2026."
+  ]},
+  {"type": "heading", "level": 1, "text": "Nội dung"},
+  {"type": "heading", "level": 2, "text": "Cơ sở lý luận"},
+  {"type": "paragraph", "text": "Hoạt động nhóm là hình thức tổ chức trong đó học sinh cùng thực hiện một nhiệm vụ học tập, trao đổi và báo cáo sản phẩm chung. Trong mỗi hoạt động theo Công văn 5512, giáo viên tổ chức bốn bước: chuyển giao nhiệm vụ, thực hiện nhiệm vụ, báo cáo và thảo luận, kết luận và nhận định [2]."},
+  {"type": "heading", "level": 2, "text": "Các giải pháp đã thực hiện"},
+  {"type": "list", "ordered": true, "items": [
+    "Thiết kế phiếu học tập theo tình huống thực tế (quỹ đạo quả bóng, cổng parabol) cho Hoạt động Mở đầu.",
+    "Phân công vai trò trong nhóm (nhóm trưởng, thư ký, người báo cáo) và luân phiên sau mỗi chủ đề.",
+    "Dùng bảng nhóm để các nhóm so sánh đồ thị và cách tìm đỉnh $I\\left(-\\dfrac{b}{2a}; -\\dfrac{\\Delta}{4a}\\right)$."
+  ]},
+  {"type": "heading", "level": 2, "text": "Hiệu quả của sáng kiến"},
+  {"type": "table", "header": ["Lớp", "Sĩ số", "Điểm từ 8,0 trước áp dụng", "Điểm từ 8,0 sau áp dụng"], "rows": [
+    ["[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]"],
+    ["[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]"]
+  ]},
+  {"type": "heading", "level": 1, "text": "Kết luận và kiến nghị"},
+  {"type": "paragraph", "text": "Sáng kiến đã đạt mục đích đề ra khi [CẦN BỔ SUNG: kết quả chính theo số liệu ở bảng trên]. Tác giả kiến nghị tổ chuyên môn trao đổi cách thiết kế phiếu học tập theo tình huống thực tế để áp dụng cho các chủ đề khác."},
+  {"type": "page_break"},
+  {"type": "paragraph", "text": "**TÀI LIỆU THAM KHẢO**"},
+  {"type": "list", "ordered": true, "items": [
+    "Bộ Giáo dục và Đào tạo (2018), *Chương trình giáo dục phổ thông môn Toán* (ban hành kèm theo Thông tư 32/2018/TT-BGDĐT), Hà Nội.",
+    "Bộ Giáo dục và Đào tạo (2020), *Công văn 5512/BGDĐT-GDTrH về việc xây dựng và tổ chức thực hiện kế hoạch giáo dục của nhà trường*, Hà Nội.",
+    "[CẦN BỔ SUNG: sách giáo khoa và tài liệu tác giả đã dùng]"
+  ]}
+]

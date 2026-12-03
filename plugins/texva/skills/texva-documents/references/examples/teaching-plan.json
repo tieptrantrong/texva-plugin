@@ -1,0 +1,31 @@
+[
+  {"type": "table", "rows": [
+    ["TRƯỜNG THPT [CẦN BỔ SUNG: tên trường]\n**TỔ TOÁN – TIN**", "**CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM**\n**Độc lập - Tự do - Hạnh phúc**"]
+  ]},
+  {"type": "paragraph", "text": "**KẾ HOẠCH DẠY HỌC CỦA TỔ CHUYÊN MÔN**\n**MÔN HỌC: TOÁN – KHỐI LỚP: 10**\n*(Năm học 2026 – 2027)*"},
+  {"type": "paragraph", "text": "**I. Đặc điểm tình hình**\n**1. Số lớp; số học sinh; số học sinh học chuyên đề lựa chọn (nếu có)**"},
+  {"type": "table", "header": ["Khối", "Số lớp", "Số học sinh", "Học sinh học chuyên đề lựa chọn"], "rows": [
+    ["10", "[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]", "[CẦN BỔ SUNG]"]
+  ]},
+  {"type": "paragraph", "text": "**2. Tình hình đội ngũ:** Số giáo viên: [CẦN BỔ SUNG]; trình độ đào tạo: [CẦN BỔ SUNG].\n**3. Thiết bị dạy học; phòng học bộ môn:** [CẦN BỔ SUNG: danh mục thiết bị và phòng bộ môn của trường]."},
+  {"type": "paragraph", "text": "**II. Kế hoạch dạy học**\n**1. Phân phối chương trình** *(trích; đầy đủ theo PPCT của trường)*"},
+  {"type": "table", "header": ["Tuần", "Bài học / Chủ đề", "Số tiết", "Yêu cầu cần đạt", "Thiết bị dạy học", "Địa điểm"], "rows": [
+    ["1", "Bài 1. Mệnh đề", "[CẦN BỔ SUNG]", "Nhận biết được mệnh đề, mệnh đề phủ định, mệnh đề kéo theo; sử dụng đúng các kí hiệu $\\forall$, $\\exists$.", "Máy chiếu, phiếu học tập", "Lớp học"],
+    ["2", "Bài 2. Tập hợp và các phép toán trên tập hợp", "[CẦN BỔ SUNG]", "Thực hiện được các phép toán giao, hợp, hiệu, phần bù trên tập hợp; dùng biểu đồ Ven.", "Máy chiếu", "Lớp học"],
+    ["3", "Bài 3. Bất phương trình bậc nhất hai ẩn", "[CẦN BỔ SUNG]", "Biểu diễn được miền nghiệm của bất phương trình bậc nhất hai ẩn trên mặt phẳng toạ độ.", "Máy chiếu, phần mềm vẽ đồ thị", "Phòng tin học"],
+    ["…", "…", "…", "…", "…", "…"]
+  ]},
+  {"type": "paragraph", "text": "**2. Chuyên đề lựa chọn:** [CẦN BỔ SUNG: danh sách chuyên đề nếu trường tổ chức]."},
+  {"type": "paragraph", "text": "**III. Kiểm tra, đánh giá định kỳ**"},
+  {"type": "table", "header": ["Bài kiểm tra, đánh giá", "Thời gian", "Thời điểm", "Yêu cầu cần đạt", "Hình thức"], "rows": [
+    ["Giữa học kỳ I", "[CẦN BỔ SUNG]", "Tuần [CẦN BỔ SUNG]", "Theo các bài đã học đến thời điểm kiểm tra", "[CẦN BỔ SUNG]"],
+    ["Cuối học kỳ I", "[CẦN BỔ SUNG]", "Tuần [CẦN BỔ SUNG]", "Theo các bài của học kỳ I", "[CẦN BỔ SUNG]"],
+    ["Giữa học kỳ II", "[CẦN BỔ SUNG]", "Tuần [CẦN BỔ SUNG]", "Theo các bài đã học của học kỳ II", "[CẦN BỔ SUNG]"],
+    ["Cuối học kỳ II", "[CẦN BỔ SUNG]", "Tuần [CẦN BỔ SUNG]", "Theo các bài của học kỳ II", "[CẦN BỔ SUNG]"]
+  ]},
+  {"type": "paragraph", "text": "**IV. Các nội dung khác (nếu có):** [CẦN BỔ SUNG]"},
+  {"type": "paragraph", "text": "*[CẦN BỔ SUNG: địa danh], ngày … tháng … năm 2026*"},
+  {"type": "table", "rows": [
+    ["**TỔ TRƯỞNG**\n*(Ký và ghi rõ họ tên)*\n\n\n**[CẦN BỔ SUNG: họ tên]**", "**HIỆU TRƯỞNG**\n*(Ký và đóng dấu)*\n\n\n**[CẦN BỔ SUNG: họ tên]**"]
+  ]}
+]

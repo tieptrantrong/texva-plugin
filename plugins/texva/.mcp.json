@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "texva": {
+      "type": "http",
+      "url": "https://texva.app/mcp/beedit"
+    }
+  }
+}

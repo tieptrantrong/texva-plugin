@@ -1,0 +1,38 @@
+[
+  {"type": "exam_header", "layout": "minimal", "exam_title": "PHIẾU BÀI TẬP TUẦN 8", "subject": "Toán 5 – Số thập phân",
+   "show_student_name": true, "show_class": true, "show_date": true, "show_student_id": false},
+
+  {"type": "callout", "kind": "tip", "title": "Ghi nhớ",
+   "text": "Muốn so sánh hai số thập phân, ta so sánh phần nguyên trước; nếu phần nguyên bằng nhau thì so sánh lần lượt hàng phần mười, hàng phần trăm, hàng phần nghìn."},
+
+  {"type": "question", "kind": "short_answer", "answer_lines": 2,
+   "text": "Viết các số thập phân sau:\na) Ba phẩy bảy mươi lăm: ……………\nb) Mười hai phẩy không năm: ……………"},
+  {"type": "answer_key", "text": "a) $3{,}75$; b) $12{,}05$"},
+
+  {"type": "question", "kind": "multiple_choice",
+   "text": "Khoanh vào chữ đặt trước số lớn nhất trong các số sau:",
+   "choices": [{"text": "$4{,}5$"}, {"text": "$4{,}35$"}, {"text": "$4{,}53$", "correct": true}, {"text": "$4{,}305$"}]},
+  {"type": "answer_key", "text": "C"},
+
+  {"type": "question", "kind": "true_false", "text": "$0{,}5 = 0{,}50$", "answer": true},
+
+  {"type": "question", "kind": "calculation", "answer_lines": 6,
+   "text": "Đặt tính rồi tính:\na) $35{,}6 + 7{,}48$\nb) $52{,}3 - 18{,}75$"},
+  {"type": "answer_key", "text": "a) $43{,}08$; b) $33{,}55$"},
+
+  {"type": "question", "kind": "short_answer", "answer_lines": 0,
+   "text": "Viết mỗi phân số thập phân sau thành số thập phân (theo mẫu):"},
+  {"type": "table", "header": ["Phân số thập phân", "Số thập phân"],
+   "rows": [["$\\frac{7}{10}$", "$0{,}7$ (mẫu)"], ["$\\frac{25}{100}$", ""], ["$\\frac{3}{1000}$", ""], ["$\\frac{108}{100}$", ""]]},
+  {"type": "answer_key", "text": "$\\frac{25}{100} = 0{,}25$; $\\frac{3}{1000} = 0{,}003$; $\\frac{108}{100} = 1{,}08$"},
+
+  {"type": "heading", "level": 2, "text": "Bài tập vận dụng"},
+  {"type": "question", "kind": "free_response", "answer_lines": 5,
+   "text": "Một mảnh vườn hình chữ nhật có chiều dài $25{,}5\\ \\text{m}$, chiều rộng kém chiều dài $8{,}7\\ \\text{m}$. Tính chu vi mảnh vườn đó."},
+  {"type": "hint", "text": "Tìm chiều rộng trước, rồi tính chu vi: (chiều dài + chiều rộng) × 2."},
+  {"type": "solution", "text": "Chiều rộng mảnh vườn là: $25{,}5 - 8{,}7 = 16{,}8\\ (\\text{m})$.",
+   "blocks": [
+     {"type": "paragraph", "text": "Chu vi mảnh vườn là: $(25{,}5 + 16{,}8) \\times 2 = 84{,}6\\ (\\text{m})$."},
+     {"type": "paragraph", "text": "Đáp số: $84{,}6\\ \\text{m}$."}
+   ]}
+]

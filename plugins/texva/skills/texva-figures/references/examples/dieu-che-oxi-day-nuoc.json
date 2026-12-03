@@ -1,0 +1,198 @@
+{
+ "shapes": [
+  {
+   "kind": "rect",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0.25
+    ]
+   ],
+   "props": {
+    "fill": "#8d6e63",
+    "nostroke": true
+   }
+  },
+  {
+   "kind": "burner",
+   "points": [
+    [
+     1.2,
+     0.25
+    ],
+    [
+     3.4,
+     3
+    ]
+   ]
+  },
+  {
+   "kind": "testtube",
+   "points": [
+    [
+     3.4,
+     2.6
+    ],
+    [
+     4.6,
+     6.6
+    ]
+   ],
+   "props": {
+    "rotate": -100,
+    "liquid": 0.25,
+    "liquidcolor": "#6a1b9a"
+   }
+  },
+  {
+   "kind": "polyline",
+   "points": [
+    [
+     5.9,
+     4.25
+    ],
+    [
+     8.5,
+     4.25
+    ],
+    [
+     8.5,
+     1.6
+    ],
+    [
+     10.4,
+     1.6
+    ]
+   ],
+   "props": {
+    "line width": "1.2pt"
+   }
+  },
+  {
+   "kind": "trough",
+   "points": [
+    [
+     8,
+     0.25
+    ],
+    [
+     15,
+     3
+    ]
+   ],
+   "props": {
+    "liquid": 0.7,
+    "liquidcolor": "#4fc3f7"
+   }
+  },
+  {
+   "kind": "rect",
+   "points": [
+    [
+     10.05,
+     1.2
+    ],
+    [
+     11.35,
+     3.4
+    ]
+   ],
+   "props": {
+    "fill": "#4fc3f7",
+    "nostroke": true
+   }
+  },
+  {
+   "kind": "testtube",
+   "points": [
+    [
+     10,
+     1.2
+    ],
+    [
+     11.4,
+     5.6
+    ]
+   ],
+   "props": {
+    "rotate": 180
+   }
+  },
+  {
+   "kind": "ellipse",
+   "points": [
+    [
+     10.4,
+     1.9
+    ],
+    [
+     10.6,
+     2.1
+    ]
+   ],
+   "props": {
+    "fill": "white"
+   }
+  },
+  {
+   "kind": "ellipse",
+   "points": [
+    [
+     10.6,
+     2.4
+    ],
+    [
+     10.8,
+     2.6
+    ]
+   ],
+   "props": {
+    "fill": "white"
+   }
+  },
+  {
+   "kind": "text",
+   "points": [
+    [
+     3.2,
+     6
+    ]
+   ],
+   "label": "$KMnO_4$"
+  },
+  {
+   "kind": "text",
+   "points": [
+    [
+     2.3,
+     -0.6
+    ]
+   ],
+   "label": "Đèn cồn"
+  },
+  {
+   "kind": "text",
+   "points": [
+    [
+     12.8,
+     6
+    ]
+   ],
+   "label": "Khí $O_2$"
+  },
+  {
+   "kind": "text",
+   "points": [
+    [
+     13.5,
+     -0.6
+    ]
+   ],
+   "label": "Chậu nước"
+  }
+ ]
+}

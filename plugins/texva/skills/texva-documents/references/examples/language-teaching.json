@@ -1,0 +1,45 @@
+[
+  {"type": "exam_header", "layout": "minimal", "exam_title": "ENGLISH 6 – PERSONALITY ADJECTIVES", "subject": "Tiếng Anh 6 · Worksheet 1",
+   "show_student_name": true, "show_class": true, "show_date": true, "show_student_id": false},
+
+  {"type": "heading", "level": 1, "text": "A. VOCABULARY"},
+  {"type": "table", "header": ["Word", "IPA", "Part of speech", "Meaning"],
+   "rows": [
+     ["friendly", "/ˈfrendli/", "adj", "thân thiện"],
+     ["funny", "/ˈfʌni/", "adj", "hài hước"],
+     ["kind", "/kaɪnd/", "adj", "tốt bụng"],
+     ["clever", "/ˈklevə(r)/", "adj", "thông minh"],
+     ["creative", "/kriˈeɪtɪv/", "adj", "sáng tạo"],
+     ["confident", "/ˈkɒnfɪdənt/", "adj", "tự tin"],
+     ["thoughtful", "/ˈθɔːtfl/", "adj", "chu đáo, ân cần"]
+   ]},
+
+  {"type": "heading", "level": 2, "text": "Exercise 1 (Questions 1–3). Complete the sentences with the words in the box."},
+  {"type": "callout", "kind": "plain", "text": "**kind** – **confident** – **funny** – **creative**"},
+  {"type": "question", "kind": "short_answer", "answer_lines": 0,
+   "text": "Minh always makes us laugh. He is very ……………."},
+  {"type": "answer_key", "text": "funny"},
+  {"type": "question", "kind": "short_answer", "answer_lines": 0,
+   "text": "Lan often helps old people cross the street. She is ……………."},
+  {"type": "answer_key", "text": "kind"},
+  {"type": "question", "kind": "short_answer", "answer_lines": 0,
+   "text": "Nam draws beautiful pictures and has lots of new ideas. He is ……………."},
+  {"type": "answer_key", "text": "creative"},
+
+  {"type": "heading", "level": 2, "text": "Exercise 2 (Question 4). Choose the correct answer."},
+  {"type": "question", "kind": "multiple_choice",
+   "text": "My best friend …………… short black hair and a round face.",
+   "choices": [{"text": "have"}, {"text": "has", "correct": true}, {"text": "is"}, {"text": "are"}]},
+  {"type": "answer_key", "text": "B"},
+
+  {"type": "heading", "level": 2, "text": "Exercise 3 (Question 5). Match the questions with the answers."},
+  {"type": "question", "kind": "short_answer", "answer_lines": 0,
+   "text": "Match each question (1–3) with its answer (a–c). Write the letter next to the number."},
+  {"type": "table", "header": ["Questions", "", "Answers"],
+   "rows": [
+     ["1. What does your best friend look like?", "", "a. She's kind and funny."],
+     ["2. What is she like?", "", "b. She's reading a book in the library."],
+     ["3. What is she doing now?", "", "c. She has long hair and big eyes."]
+   ]},
+  {"type": "answer_key", "text": "1 – c, 2 – a, 3 – b"}
+]

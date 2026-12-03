@@ -1,0 +1,16 @@
+{
+  "graph": {
+    "nodes": [
+      { "id": "start", "x": -2.2, "y": 0, "label": "", "style": "text" },
+      { "id": "q0", "x": 0, "y": 0, "label": "$q_0$", "style": "white", "fill": "#e3f2fd" },
+      { "id": "q1", "x": 3, "y": 0, "label": "$q_1$", "style": "white" },
+      { "id": "q2", "x": 6, "y": 0, "label": "$q_2$", "style": "white", "double": true, "fill": "#e8f5e9" }
+    ],
+    "edges": [
+      { "from": "start", "to": "q0", "directed": true },
+      { "from": "q0", "to": "q1", "label": "$a$", "bend": 20 },
+      { "from": "q1", "to": "q0", "label": "$b$", "bend": 20 },
+      { "from": "q1", "to": "q2", "label": "$a$" }
+    ]
+  }
+}

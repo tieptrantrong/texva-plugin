@@ -1,0 +1,25 @@
+{
+  "shapes": [
+    {
+      "kind": "vartable",
+      "points": [[0, 0]],
+      "props": {
+        "vt": {
+          "variant": "bbt",
+          "functionName": "y",
+          "derivLabel": "y'",
+          "valueLabel": "y",
+          "columns": [
+            { "x": "-\\infty", "sign": "", "fValue": "-\\infty", "fPosition": "bottom" },
+            { "x": "", "sign": "+" },
+            { "x": "-1", "sign": "0", "fValue": "4", "fPosition": "top" },
+            { "x": "", "sign": "-" },
+            { "x": "1", "sign": "0", "fValue": "0", "fPosition": "bottom" },
+            { "x": "", "sign": "+" },
+            { "x": "+\\infty", "sign": "", "fValue": "+\\infty", "fPosition": "top" }
+          ]
+        }
+      }
+    }
+  ]
+}

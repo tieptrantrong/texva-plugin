@@ -1,0 +1,39 @@
+{
+ "solid": {
+  "kind": "pyramid4-sa",
+  "points": [
+   {
+    "name": "O",
+    "op": "intersect",
+    "of": [
+     "A",
+     "C",
+     "B",
+     "D"
+    ]
+   },
+   {
+    "name": "M",
+    "op": "mid",
+    "of": [
+     "S",
+     "C"
+    ]
+   }
+  ],
+  "segments": [
+   [
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "D"
+   ],
+   [
+    "O",
+    "M"
+   ]
+  ]
+ }
+}

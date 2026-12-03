@@ -1,0 +1,15 @@
+{
+ "construction": [
+  "A=(0,0)",
+  "B=(9,0)",
+  "C=(3,6)",
+  "Polygon(A,B,C)",
+  "O=Circumcenter(A,B,C)",
+  "k=Circumcircle(A,B,C)",
+  "I=Incenter(A,B,C)",
+  "c=Segment(A,B)",
+  "F=Foot(I,c)",
+  "n=Circle(I,F)"
+ ],
+ "shapes": []
+}

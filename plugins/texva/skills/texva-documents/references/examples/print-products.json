@@ -1,0 +1,21 @@
+[
+  {"type": "paragraph", "text": "**TRƯỜNG THCS [CẦN BỔ SUNG: tên trường]**"},
+  {"type": "heading", "level": 1, "text": "THỜI KHOÁ BIỂU LỚP 6A"},
+  {"type": "paragraph", "text": "*Học kỳ I · Năm học 2026 – 2027 · GVCN: [CẦN BỔ SUNG: họ tên]*"},
+  {"type": "table",
+   "header": ["Buổi", "Tiết", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu"],
+   "rows": [
+    ["Sáng", "1", "Chào cờ", "Toán", "Ngữ văn", "Tiếng Anh", "Toán"],
+    ["", "2", "Toán", "Ngữ văn", "Toán", "Khoa học tự nhiên", "Ngữ văn"],
+    ["", "3", "Ngữ văn", "Tiếng Anh", "Lịch sử và Địa lí", "Toán", "Giáo dục công dân"],
+    ["", "4", "Khoa học tự nhiên", "Tin học", "Tiếng Anh", "Ngữ văn", "Khoa học tự nhiên"],
+    ["", "5", "Lịch sử và Địa lí", "", "Công nghệ", "", "Sinh hoạt lớp"],
+    ["Chiều", "1", "Giáo dục thể chất", "Âm nhạc", "", "Mĩ thuật", ""],
+    ["", "2", "Hoạt động trải nghiệm", "Giáo dục thể chất", "", "Hoạt động trải nghiệm", ""],
+    ["", "3", "", "", "", "", ""]
+  ]},
+  {"type": "paragraph", "text": "*Áp dụng từ ngày [CẦN BỔ SUNG: ngày áp dụng]. Các tiết để trống: không có giờ học.*"},
+  {"type": "callout", "kind": "note", "title": "Lưu ý", "text": "Học sinh có mặt trước giờ vào tiết 1 buổi sáng 15 phút. Mang đồ thể thao vào các buổi có tiết Giáo dục thể chất."},
+  {"type": "paragraph", "text": "*[CẦN BỔ SUNG: địa danh], ngày … tháng … năm 2026*"},
+  {"type": "paragraph", "text": "**GIÁO VIÊN CHỦ NHIỆM**\n\n\n**[CẦN BỔ SUNG: họ tên]**"}
+]

@@ -1,0 +1,13 @@
+{
+ "construction": [
+  "A=(0,0)",
+  "B=(8,0)",
+  "C=(2,5)",
+  "Polygon(A,B,C)",
+  "d=AngleBisector(B,A,C)",
+  "e=PerpendicularBisector(A,B)",
+  "M=Midpoint(A,B)",
+  "I=Intersect(d,e)"
+ ],
+ "shapes": []
+}

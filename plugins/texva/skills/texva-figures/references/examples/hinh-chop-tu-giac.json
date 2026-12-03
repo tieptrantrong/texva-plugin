@@ -1,0 +1,21 @@
+{
+ "shapes": [
+  {
+   "kind": "pyramid4",
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "props": {
+    "vlabels": "S,A,B,C,D",
+    "showlabels": true
+   }
+  }
+ ]
+}

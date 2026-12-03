@@ -1,0 +1,16 @@
+{
+ "construction": [
+  "O=(0,0)",
+  "P=(7,0)",
+  "c=Circle(O,2.5)",
+  "l=Line(O,P)",
+  "t=Tangent(P,c)",
+  "T=Intersect(c,t)",
+  "S=ReflectLine(T,l)",
+  "Segment(P,T)",
+  "Segment(P,S)",
+  "Segment(O,T)",
+  "Segment(O,S)"
+ ],
+ "shapes": []
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 380">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#37474f"/></marker></defs>
+  <rect x="110" y="10" width="140" height="40" rx="20" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="180" y="36" text-anchor="middle" font-size="16">Bắt đầu</text>
+  <polygon points="125,80 255,80 235,120 105,120" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5"/>
+  <text x="180" y="106" text-anchor="middle" font-size="16">Nhập $a, b$</text>
+  <polygon points="180,150 250,185 180,220 110,185" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="180" y="191" text-anchor="middle" font-size="16">$a \ne 0$?</text>
+  <rect x="110" y="250" width="140" height="40" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5"/>
+  <text x="180" y="276" text-anchor="middle" font-size="16">$x = -\frac{b}{a}$</text>
+  <rect x="110" y="320" width="140" height="40" rx="20" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+  <text x="180" y="346" text-anchor="middle" font-size="16">Kết thúc</text>
+  <polygon points="360,150 415,185 360,220 305,185" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="360" y="191" text-anchor="middle" font-size="16">$b = 0$?</text>
+  <rect x="300" y="250" width="120" height="40" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+  <text x="360" y="276" text-anchor="middle" font-size="16">Vô số nghiệm</text>
+  <rect x="470" y="165" width="105" height="40" fill="#ffebee" stroke="#c62828" stroke-width="1.5"/>
+  <text x="522" y="191" text-anchor="middle" font-size="16">Vô nghiệm</text>
+  <line x1="180" y1="50" x2="180" y2="80" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <line x1="180" y1="120" x2="180" y2="150" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <line x1="180" y1="220" x2="180" y2="250" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <line x1="180" y1="290" x2="180" y2="320" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <line x1="250" y1="185" x2="305" y2="185" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <line x1="360" y1="220" x2="360" y2="250" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <line x1="415" y1="185" x2="470" y2="185" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <polyline points="360,290 360,340 250,340" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#m)"/>
+  <polyline points="522,205 522,340 360,340" fill="none" stroke="#37474f" stroke-width="1.5"/>
+  <text x="188" y="241" font-size="13">Có</text>
+  <text x="256" y="176" font-size="13">Không</text>
+  <text x="368" y="241" font-size="13">Có</text>
+  <text x="421" y="176" font-size="13">Không</text>
+</svg>

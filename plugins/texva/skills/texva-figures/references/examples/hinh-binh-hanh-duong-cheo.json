@@ -1,0 +1,14 @@
+{
+ "construction": [
+  "A=(0,0)",
+  "B=(7,0)",
+  "D=(2,4)",
+  "u=Segment(A,B)",
+  "C=Translate(D,u)",
+  "Polygon(A,B,C,D)",
+  "p=Segment(A,C)",
+  "q=Segment(B,D)",
+  "O=Intersect(p,q)"
+ ],
+ "shapes": []
+}
